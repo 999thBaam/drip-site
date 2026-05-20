@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Drip — Book Insights</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+<style>
+  :root { --cream:#FAF6F1; --ink:#2D1B0E; --muted:#6B4E3D; --accent:#C8842D; --accent-dark:#9A5F1E; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { background:var(--cream); color:var(--ink); font-family:'DM Sans',-apple-system,system-ui,sans-serif; line-height:1.6; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:680px; margin:0 auto; padding:64px 24px 80px; }
+  .mark { width:64px; height:64px; border-radius:15px; background:#fff; box-shadow:0 4px 14px rgba(200,132,45,.25); display:flex; align-items:center; justify-content:center; margin-bottom:28px; }
+  .mark span { font-family:'Playfair Display',Georgia,serif; font-weight:900; font-size:38px; color:var(--accent); }
+  h1 { font-family:'Playfair Display',Georgia,serif; font-weight:900; font-size:44px; line-height:1.1; letter-spacing:-.5px; margin-bottom:14px; }
+  .tag { font-size:19px; color:var(--muted); margin-bottom:36px; }
+  .lead { font-size:17px; margin-bottom:20px; }
+  .lead b { color:var(--accent-dark); font-weight:700; }
+  .steps { list-style:none; margin:28px 0; }
+  .steps li { padding:14px 0 14px 44px; position:relative; border-bottom:1px solid rgba(0,0,0,.06); font-size:16px; }
+  .steps li:last-child { border-bottom:none; }
+  .steps li::before { content:counter(s); counter-increment:s; position:absolute; left:0; top:13px; width:28px; height:28px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; font-size:14px; display:flex; align-items:center; justify-content:center; }
+  .steps { counter-reset:s; }
+  .links { margin-top:44px; display:flex; gap:14px; flex-wrap:wrap; }
+  .links a { font-size:15px; font-weight:600; color:var(--accent-dark); text-decoration:none; padding:11px 20px; border:1.5px solid rgba(200,132,45,.4); border-radius:11px; transition:background .15s; }
+  .links a:hover { background:rgba(200,132,45,.1); }
+  footer { margin-top:56px; font-size:13px; color:var(--muted); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="mark"><span>D</span></div>
+  <h1>Drip — Book Insights</h1>
+  <p class="tag">Read a book in 60 seconds.</p>
+
+  <p class="lead">You open Instagram. Before the feed loads, Drip shows a <b>60-second insight</b> from a book you actually want to read. Read it, then carry on — or skip back to what you were doing.</p>
+
+  <p class="lead">No quotas. No notifications begging for attention. Just one idea, every time you reach for a distracting app.</p>
+
+  <ol class="steps">
+    <li>Pick the apps that pull you in.</li>
+    <li>Drip walks you through a one-time iOS Shortcuts setup — about 5 minutes.</li>
+    <li>Open one of those apps. Drip shows a lesson first. Read it, or skip.</li>
+    <li>Finish real books — Atomic Habits, Deep Work, Indistractable and more — one drip at a time.</li>
+  </ol>
+
+  <div class="links">
+    <a href="./privacy.html">Privacy Policy</a>
+    <a href="./support.html">Support</a>
+  </div>
+
+  <footer>
+    By Abhishek Jain. Made by the same person behind Pause — The Focus Revolution.<br>
+    © 2026 Abhishek Jain.
+  </footer>
+</div>
+</body>
+</html>
